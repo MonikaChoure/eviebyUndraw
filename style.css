@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato';
+}
+
+.header {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 14.5%;
+    background: rgb(102, 97, 254);
+    position: fixed;
+    z-index: 100;
+    top: 0;
+}
+
+.header h2 {
+    font-size: 20px;
+    color: white;
+    font-weight: 490;
+}
+
+.header .links {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+}
+
+.header .links a {
+    text-decoration: none;
+    color: whitesmoke;
+    transition: all ease-in 0.25s;
+}
+
+.header .links a:hover {
+    border-bottom: 1px solid whitesmoke;
+    color: white;
+}
+
+.home {
+    width: 100%;
+    height: 95vh;
+    background: url('./assets/evie_default_bg.jpeg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 30px;
+    color: white;
+    position: relative;
+    padding: 0 32%;
+}
+
+.home::after {
+    width: 100%;
+    height: 100%;
+    background: rgba(102, 97, 254, 0.9);
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.home h2,
+.home p,
+.home .btn {
+    z-index: 10;
+    text-align: start;
+}
+
+.home h2 {
+    font-size: 28px;
+    font-weight: 480;
+}
+
+.home p {
+    font-size: 17px;
+    line-height: 28px;
+}
+
+.home .btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.home .btn button {
+    border-radius: 30px;
+    outline: none;
+    border: 1px solid white;
+    padding: 15px 30px;
+    text-transform: capitalize;
+    transition: all ease in 0.3s;
+    cursor: pointer;
+}
+
+.home .btn button:nth-child(1) {
+    background: rgba(7, 208, 154, 0.901);
+    color: white;
+    border: 1px solid rgb(7, 208, 156);
+}
+
+.home .btn button:nth-child(2) {
+    background: transparent;
+    color: white;
+}
+
+.home .btn button:nth-child(1):hover {
+    background: rgb(5, 142, 105);
+    color: white;
+    border: 1px solid rgb(5, 142, 105);
+}
+
+.container {
+    width: 100%;
+    padding: 50px 14.5%;
+    background: white;
+
+}
+
+.container .title {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.container .title h2 {
+    font-weight: 490;
+}
+
+.container .title p {
+    color: gray;
+}
+
+.container .card-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 30px;
+    gap: 25px;
+}
+
+.container .card-container .card {
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-container .card img {
+    width: 100%;
+    height: 100px;
+}
+
+.card-container .card h2 {
+    font-size: 18px;
+    font-weight: 450;
+    margin-top: 20px;
+}
+
+.card-container .card p {
+    color: gray;
+    line-height: 25px;
+}
+
+.layout {
+    width: 100%;
+    padding: 100px 14.5%;
+    background: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: row;
+}
+
+.layout img {
+    width: 50%;
+    height: 200px;
+}
+
+.layout .new {
+    width: 50%;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.layout .new h2 {
+    font-weight: 450;
+}
+
+.layout .new p {
+    color: gray;
+    line-height: 25px;
+}
+
+.content {
+    width: 100%;
+    padding: 100px 14.5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    background: linear-gradient(270deg, #6c63ff, #4641ff);
+    color: #fff;
+}
+
+.content h2 {
+    font-weight: 490;
+}
+
+.content p {
+    color: whitesmoke;
+}
+
+.content a {
+    text-decoration: none;
+    padding: 15px 25px;
+    background: rgb(7, 208, 156);
+    color: white;
+    border-radius: 28px;
+    border: 1px solid rgb(7, 208, 156);
+    transition: all ease-in;
+}
+
+.content a:hover {
+    background: rgb(5, 142, 105);
+}
+
+.footer {
+    width: 100%;
+    padding: 80px 14.5%;
+    background: #333;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+.footer .links a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 480;
+}
+
+.footer .links1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.footer .links1 p{
+    color: white;
+    font-size: 0.9rem;
+}
+.footer .links1 a{
+    text-decoration: none;
+    border-bottom: 2px dotted whitesmoke;
+    color: whitesmoke;
+    transition: all ease-in 0.25s;
+}
+.footer .links1 a:hover{
+    color:  white;
+}
+.footer .links2{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: whitesmoke;
+    text-align: center;
+    font-size: 0.9rem;
+    gap: 5px;
+}
+.footer .links2 a{
+    text-decoration: none;
+    color: whitesmoke;
+    border-bottom: 2px dotted whitesmoke;
+}
